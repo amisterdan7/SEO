@@ -1,0 +1,31 @@
+---
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  profile: CollectionEntry<"profiles">["data"];
+  canonicalPath: string;
+}
+
+const { profile, canonicalPath } = Astro.props;
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: profile.name,
+  alternateName: profile.alternateName,
+  jobTitle: profile.specialty,
+  description: profile.description,
+  url: new URL(canonicalPath, Astro.site).href,
+  image: profile.ogImage,
+  telephone: profile.telephone,
+  knowsAbout: profile.knowsAbout,
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: profile.location.locality,
+    addressRegion: profile.location.region,
+    addressCountry: profile.location.country,
+  },
+  sameAs: profile.sameAs,
+};
+---
+
+<script type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, "\\u003c")} />
