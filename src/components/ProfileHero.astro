@@ -1,0 +1,39 @@
+---
+import { Picture } from "astro:assets";
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  profile: CollectionEntry<"profiles">;
+}
+
+const { profile } = Astro.props;
+---
+
+<section class="hero" aria-labelledby="profile-name">
+  <div class="hero-copy">
+    <p class="eyebrow">{profile.data.location.serviceArea}</p>
+    <h1 id="profile-name">{profile.data.name}<span>{profile.data.specialty}</span></h1>
+    <p class="hero-bio">{profile.data.bio}</p>
+    <nav class="hero-actions" aria-label="Contato e portfólio">
+      <a class="button button-primary" href={profile.data.whatsapp} target="_blank" rel="noopener noreferrer">
+        Fale comigo pelo WhatsApp
+      </a>
+      <a class="button button-secondary" href={profile.data.sameAs[0]} target="_blank" rel="me noopener noreferrer">
+        Veja meu GitHub
+      </a>
+    </nav>
+  </div>
+  <Picture
+    src={profile.data.image}
+    alt={profile.data.imageAlt}
+    formats={["avif", "webp"]}
+    widths={[320, 480, 640]}
+    sizes="(max-width: 760px) 72vw, 320px"
+    width={640}
+    height={640}
+    loading="eager"
+    fetchpriority="high"
+    decoding="async"
+    class="portrait"
+  />
+</section>
