@@ -10,7 +10,7 @@
   "bio": "Crio APIs, automações com inteligência artificial, integrações de sistemas e soluções web de alta performance. Atendo em Mossoró/RN e remotamente em todo o Brasil.",
   "image": "../../assets/profiles/ricardo-amisterdan.png",
   "imageAlt": "Ricardo Amisterdan — Desenvolvedor de Automação e IA em Mossoró",
-  "ogImage": "https://amisterdan.dev/og/amisterdan-desenvolvedor.jpg",
+  "ogImage": "https://amisterdan-dev.pages.dev/og/amisterdan-desenvolvedor.jpg",
   "telephone": "+55-84-99946-1656",
   "whatsapp": "https://wa.me/5584999461656",
   "sameAs": [
@@ -52,22 +52,22 @@
   "projects": [
     {
       "name": "academia-fit-api",
-      "description": "API para gestão de academias e rotinas fitness.",
+      "description": "API REST para gestão de academias, alunos e rotinas fitness.",
       "url": "https://github.com/amisterdan7/academia-fit-api"
     },
     {
       "name": "automacao-ia",
-      "description": "Automação de processos impulsionada por inteligência artificial.",
+      "description": "Automação de processos e fluxos operacionais impulsionada por inteligência artificial.",
       "url": "https://github.com/amisterdan7/automacao-ia"
     },
     {
       "name": "dealflow-intelligence",
-      "description": "Inteligência e automação para fluxos comerciais e dealflow.",
+      "description": "Inteligência e automação para análise e gestão de fluxos comerciais (dealflow).",
       "url": "https://github.com/amisterdan7/dealflow-intelligence"
     },
     {
       "name": "Cart-AI",
-      "description": "IA aplicada à experiência de carrinho e e-commerce.",
+      "description": "IA aplicada à recomendação, conversão e experiência de carrinho em e-commerce.",
       "url": "https://github.com/amisterdan7/Cart-AI"
     }
   ]
