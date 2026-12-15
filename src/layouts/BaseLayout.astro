@@ -1,0 +1,28 @@
+---
+import type { CollectionEntry } from "astro:content";
+import SeoHead from "../components/seo/SeoHead.astro";
+import JsonLd from "../components/seo/JsonLd.astro";
+import "../styles/global.css";
+
+interface Props {
+  profile: CollectionEntry<"profiles">;
+  canonicalPath: string;
+  pageType: "profile" | "website";
+}
+
+const { profile, canonicalPath, pageType } = Astro.props;
+---
+
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f5f7f6" />
+    <SeoHead profile={profile.data} canonicalPath={canonicalPath} pageType={pageType} />
+    <JsonLd profile={profile.data} canonicalPath={canonicalPath} />
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>
