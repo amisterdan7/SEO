@@ -1,0 +1,22 @@
+---
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  profile: CollectionEntry<"profiles">["data"];
+}
+
+const { profile } = Astro.props;
+const socialNames = new Map([
+  ["https://github.com/amisterdan7", "GitHub"],
+  ["https://www.linkedin.com/in/ricardo-amisterdan/", "LinkedIn"],
+  ["https://www.instagram.com/ricardo_amisterdan/", "Instagram"],
+]);
+---
+
+<nav class="social-links" aria-label="Redes sociais oficiais">
+  {profile.sameAs.map((url) => (
+    <a href={url} target="_blank" rel="me noopener noreferrer">
+      {socialNames.get(url) ?? new URL(url).hostname}
+    </a>
+  ))}
+</nav>
