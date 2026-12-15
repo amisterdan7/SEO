@@ -1,0 +1,18 @@
+---
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  project: CollectionEntry<"profiles">["data"]["projects"][number];
+}
+
+const { project } = Astro.props;
+const rel = [...new Set(["noopener", "noreferrer", ...project.rel])].join(" ");
+---
+
+<article class="project-card">
+  <h3>{project.name}</h3>
+  <p>{project.description}</p>
+  <a href={project.url} target="_blank" rel={rel} aria-label={`Ver projeto ${project.name} no GitHub`}>
+    Ver repositório <span aria-hidden="true">↗</span>
+  </a>
+</article>
