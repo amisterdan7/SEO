@@ -1,0 +1,19 @@
+---
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+  profile: CollectionEntry<"profiles">["data"];
+}
+
+const { profile } = Astro.props;
+---
+
+<section class="section-block" aria-labelledby="skills-heading">
+  <div class="section-heading">
+    <p class="eyebrow">Como posso ajudar</p>
+    <h2 id="skills-heading">Especialidades</h2>
+  </div>
+  <ul class="skill-list">
+    {profile.skills.map((skill) => <li>{skill}</li>)}
+  </ul>
+</section>
