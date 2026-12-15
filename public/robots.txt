@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://amisterdan.dev/sitemap-index.xml
+Sitemap: https://amisterdan-dev.pages.dev/sitemap-index.xml

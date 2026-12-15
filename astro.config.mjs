@@ -21,7 +21,7 @@ function findNonCanonicalProfilePaths(directory) {
 const nonCanonicalProfilePaths = new Set(findNonCanonicalProfilePaths(profilesDirectory));
 
 export default defineConfig({
-  site: "https://amisterdan.dev",
+  site: 'https://amisterdan-dev.pages.dev',
   output: "static",
   integrations: [
     sitemap({
