@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amisterdan.dev/sitemap-index.xml
